@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "dependencies": {
     "react": "^18.2.0",
@@ -13,6 +15,8 @@
     "react-router-dom": "^6.14.1"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "ghpages": "^0.0.10",
     "rollup-plugin-esbuild": "^6.2.1",
     "vite": "^7.1.12"
   }
